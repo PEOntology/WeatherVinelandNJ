@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-11-29T16:07:42+00:00",
+ "retrieved_at": "2026-11-29T16:14:48+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -17,9 +17,9 @@
   {
    "name": "Today",
    "temp_f": 55,
-   "short": "Partly Sunny",
+   "short": "Mostly Sunny",
    "precip_pct": 3,
-   "wind": "S 5 mph"
+   "wind": "SW 5 mph"
   },
   {
    "name": "Tonight",
