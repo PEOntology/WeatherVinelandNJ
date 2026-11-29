@@ -5,7 +5,7 @@
  "boundary_approximate": false,
  "timezone": "America/New_York",
  "start_date": "2026-05-01",
- "generated_at": "2026-11-29T18:52:27+00:00",
+ "generated_at": "2026-11-29T19:27:57+00:00",
  "lightning_events_published": false,
  "records": [
   {
@@ -10620,7 +10620,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-11-29T13:02:53+00:00"
+   "retrieved_at": "2026-11-29T19:27:55+00:00"
   },
   {
    "date": "2026-11-27",
@@ -10674,7 +10674,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-11-29T13:02:54+00:00"
+   "retrieved_at": "2026-11-29T19:27:56+00:00"
   },
   {
    "date": "2026-11-28",
@@ -10728,7 +10728,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-11-29T13:02:55+00:00"
+   "retrieved_at": "2026-11-29T19:27:57+00:00"
   },
   {
    "date": "2026-11-29",
