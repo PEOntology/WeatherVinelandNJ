@@ -1,14 +1,14 @@
 {
- "retrieved_at": "2026-12-02T14:49:16+00:00",
+ "retrieved_at": "2026-12-02T14:56:21+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
   "station_name": "Millville Municipal Airport",
   "observed_at": "2026-12-02T13:54:00+00:00",
   "description": "Clear",
-  "temp_f": null,
+  "temp_f": 37.0,
   "dewpoint_f": 32.0,
-  "humidity_pct": null,
+  "humidity_pct": 81.8,
   "wind_mph": 0.0,
   "wind_gust_mph": null,
   "wind_dir_deg": 0
@@ -17,7 +17,7 @@
   {
    "name": "Today",
    "temp_f": 52,
-   "short": "Patchy Freezing Fog then Sunny",
+   "short": "Areas Of Freezing Fog then Sunny",
    "precip_pct": 0,
    "wind": "0 mph"
   },
