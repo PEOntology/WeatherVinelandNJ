@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-02T13:51:48+00:00",
+ "retrieved_at": "2026-12-02T13:52:14+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -17,7 +17,7 @@
   {
    "name": "Today",
    "temp_f": 52,
-   "short": "Areas Of Freezing Fog then Sunny",
+   "short": "Patchy Freezing Fog then Sunny",
    "precip_pct": 0,
    "wind": "0 mph"
   },
