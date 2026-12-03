@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-03T09:16:44+00:00",
+ "retrieved_at": "2026-12-03T09:23:51+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -17,7 +17,7 @@
   {
    "name": "Overnight",
    "temp_f": 29,
-   "short": "Patchy Freezing Fog",
+   "short": "Patchy Fog",
    "precip_pct": 0,
    "wind": "0 mph"
   },
@@ -43,6 +43,6 @@
    "wind": "E 0 to 5 mph"
   }
  ],
- "forecast_updated": "2026-12-03T07:17:02+00:00",
+ "forecast_updated": "2026-12-03T09:07:35+00:00",
  "alerts": []
 }
