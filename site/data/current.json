@@ -1,13 +1,13 @@
 {
- "retrieved_at": "2026-12-04T07:17:36+00:00",
+ "retrieved_at": "2026-12-04T07:23:31+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
   "station_name": "Millville Municipal Airport",
-  "observed_at": "2026-12-04T05:54:00+00:00",
-  "description": "",
+  "observed_at": "2026-12-04T06:54:00+00:00",
+  "description": "Clear",
   "temp_f": null,
-  "dewpoint_f": 37.0,
+  "dewpoint_f": 35.1,
   "humidity_pct": null,
   "wind_mph": 0.0,
   "wind_gust_mph": null,
