@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-04T11:41:35+00:00",
+ "retrieved_at": "2026-12-04T11:41:58+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -15,21 +15,14 @@
  },
  "forecast": [
   {
-   "name": "Overnight",
-   "temp_f": 38,
-   "short": "Patchy Fog",
-   "precip_pct": 0,
-   "wind": "0 mph"
-  },
-  {
-   "name": "Friday",
+   "name": "Today",
    "temp_f": 62,
    "short": "Patchy Fog then Partly Sunny",
    "precip_pct": 13,
    "wind": "E 0 to 5 mph"
   },
   {
-   "name": "Friday Night",
+   "name": "Tonight",
    "temp_f": 52,
    "short": "Rain Showers",
    "precip_pct": 100,
@@ -41,6 +34,13 @@
    "short": "Slight Chance Rain Showers then Mostly Sunny",
    "precip_pct": 19,
    "wind": "W 5 to 10 mph"
+  },
+  {
+   "name": "Saturday Night",
+   "temp_f": 44,
+   "short": "Mostly Cloudy",
+   "precip_pct": 0,
+   "wind": "N 0 to 5 mph"
   }
  ],
  "forecast_updated": "2026-12-04T09:07:28+00:00",
