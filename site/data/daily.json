@@ -5,7 +5,7 @@
  "boundary_approximate": false,
  "timezone": "America/New_York",
  "start_date": "2026-05-01",
- "generated_at": "2026-12-05T05:12:18+00:00",
+ "generated_at": "2026-12-05T06:02:32+00:00",
  "lightning_events_published": false,
  "records": [
   {
@@ -8136,7 +8136,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-05T05:11:59+00:00"
+   "retrieved_at": "2026-12-05T06:02:06+00:00"
   },
   {
    "date": "2026-10-12",
@@ -11007,10 +11007,10 @@
    "status": "provisional",
    "day_ended": true,
    "rain_estimated": {
-    "value_in": null,
-    "partial_in": 0.26,
+    "value_in": 0.31,
+    "partial_in": null,
     "hours_expected": 24,
-    "hours_found": 23,
+    "hours_found": 24,
     "status": "provisional",
     "source": "NOAA MRMS MultiSensor QPE, 1-hour (Pass 2 gauge-corrected)",
     "label": "Estimated precipitation, Vineland area average"
@@ -11052,7 +11052,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-05T05:12:05+00:00"
+   "retrieved_at": "2026-12-05T06:02:13+00:00"
   },
   {
    "date": "2026-12-05",
@@ -11074,9 +11074,9 @@
     "name": "Millville Municipal Airport",
     "label": "Nearby station precipitation, Millville Municipal Airport",
     "source": "Iowa Environmental Mesonet ASOS daily summary",
-    "value_in": null,
+    "value_in": 0.01,
     "trace": false,
-    "status": "unavailable"
+    "status": "complete"
    },
    "lightning": {
     "source": "Xweather detected lightning (Lightning Enterprise)",
@@ -11090,9 +11090,9 @@
     "partial_flashes": 0,
     "first_local": null,
     "last_local": null,
-    "files_found": 35,
+    "files_found": 186,
     "files_expected": 4320,
-    "missing_seconds": 85700,
+    "missing_seconds": 82680,
     "source": "NOAA GOES-19 Geostationary Lightning Mapper (GLM L2)",
     "label": "Satellite-detected lightning flashes within Vineland (total lightning; no ground-strike split)"
    },
@@ -11106,7 +11106,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-05T05:12:09+00:00"
+   "retrieved_at": "2026-12-05T06:02:17+00:00"
   }
  ]
 }
