@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-05T13:41:38+00:00",
+ "retrieved_at": "2026-12-05T13:42:04+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -17,9 +17,9 @@
   {
    "name": "Today",
    "temp_f": 69,
-   "short": "Partly Sunny",
-   "precip_pct": 3,
-   "wind": "W 5 to 10 mph"
+   "short": "Mostly Cloudy",
+   "precip_pct": 2,
+   "wind": "W 5 to 15 mph"
   },
   {
    "name": "Tonight",
@@ -43,6 +43,6 @@
    "wind": "SE 5 to 20 mph"
   }
  ],
- "forecast_updated": "2026-12-05T09:07:13+00:00",
+ "forecast_updated": "2026-12-05T13:00:00+00:00",
  "alerts": []
 }
