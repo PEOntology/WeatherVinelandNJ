@@ -5,7 +5,7 @@
  "boundary_approximate": false,
  "timezone": "America/New_York",
  "start_date": "2026-05-01",
- "generated_at": "2026-12-06T22:14:08+00:00",
+ "generated_at": "2026-12-06T23:02:54+00:00",
  "lightning_events_published": false,
  "records": [
   {
@@ -10947,7 +10947,7 @@
    "date": "2026-12-03",
    "area": "Vineland, NJ",
    "coverage": "City of Vineland municipal boundary (Census place 3476070)",
-   "status": "incomplete",
+   "status": "complete",
    "day_ended": true,
    "rain_estimated": {
     "value_in": 0.0,
@@ -10959,10 +10959,13 @@
     "label": "Estimated precipitation, Vineland area average"
    },
    "rain_station": {
-    "value_in": null,
-    "status": "unavailable",
-    "reason": "GET https://mesonet.agron.iastate.edu/api/1/daily.json -> HTTP 502: An error occurred, please try again later.",
-    "station": "KMIV"
+    "station": "KMIV",
+    "name": "Millville Municipal Airport",
+    "label": "Nearby station precipitation, Millville Municipal Airport",
+    "source": "Iowa Environmental Mesonet ASOS daily summary",
+    "value_in": 0.0,
+    "trace": false,
+    "status": "complete"
    },
    "lightning": {
     "source": "Xweather detected lightning (Lightning Enterprise)",
@@ -10992,13 +10995,13 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-06T22:12:36+00:00"
+   "retrieved_at": "2026-12-06T23:02:43+00:00"
   },
   {
    "date": "2026-12-04",
    "area": "Vineland, NJ",
    "coverage": "City of Vineland municipal boundary (Census place 3476070)",
-   "status": "incomplete",
+   "status": "complete",
    "day_ended": true,
    "rain_estimated": {
     "value_in": 0.31,
@@ -11010,10 +11013,13 @@
     "label": "Estimated precipitation, Vineland area average"
    },
    "rain_station": {
-    "value_in": null,
-    "status": "unavailable",
-    "reason": "GET https://mesonet.agron.iastate.edu/api/1/daily.json -> HTTP 502: An error occurred, please try again later.",
-    "station": "KMIV"
+    "station": "KMIV",
+    "name": "Millville Municipal Airport",
+    "label": "Nearby station precipitation, Millville Municipal Airport",
+    "source": "Iowa Environmental Mesonet ASOS daily summary",
+    "value_in": 0.39,
+    "trace": false,
+    "status": "complete"
    },
    "lightning": {
     "source": "Xweather detected lightning (Lightning Enterprise)",
@@ -11043,13 +11049,13 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-06T22:13:00+00:00"
+   "retrieved_at": "2026-12-06T23:02:44+00:00"
   },
   {
    "date": "2026-12-05",
    "area": "Vineland, NJ",
    "coverage": "City of Vineland municipal boundary (Census place 3476070)",
-   "status": "incomplete",
+   "status": "complete",
    "day_ended": true,
    "rain_estimated": {
     "value_in": 0.5,
@@ -11061,10 +11067,13 @@
     "label": "Estimated precipitation, Vineland area average"
    },
    "rain_station": {
-    "value_in": null,
-    "status": "unavailable",
-    "reason": "GET https://mesonet.agron.iastate.edu/api/1/daily.json -> HTTP 502: An error occurred, please try again later.",
-    "station": "KMIV"
+    "station": "KMIV",
+    "name": "Millville Municipal Airport",
+    "label": "Nearby station precipitation, Millville Municipal Airport",
+    "source": "Iowa Environmental Mesonet ASOS daily summary",
+    "value_in": 0.44,
+    "trace": false,
+    "status": "complete"
    },
    "lightning": {
     "source": "Xweather detected lightning (Lightning Enterprise)",
@@ -11094,7 +11103,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-06T22:13:32+00:00"
+   "retrieved_at": "2026-12-06T23:02:45+00:00"
   },
   {
    "date": "2026-12-06",
@@ -11106,16 +11115,19 @@
     "value_in": null,
     "partial_in": 0.0,
     "hours_expected": 24,
-    "hours_found": 16,
+    "hours_found": 17,
     "status": "provisional",
     "source": "NOAA MRMS MultiSensor QPE, 1-hour (Pass 2 gauge-corrected)",
     "label": "Estimated precipitation, Vineland area average"
    },
    "rain_station": {
-    "value_in": null,
-    "status": "unavailable",
-    "reason": "GET https://mesonet.agron.iastate.edu/api/1/daily.json -> HTTP 502: An error occurred, please try again later.",
-    "station": "KMIV"
+    "station": "KMIV",
+    "name": "Millville Municipal Airport",
+    "label": "Nearby station precipitation, Millville Municipal Airport",
+    "source": "Iowa Environmental Mesonet ASOS daily summary",
+    "value_in": 0.0,
+    "trace": false,
+    "status": "complete"
    },
    "lightning": {
     "source": "Xweather detected lightning (Lightning Enterprise)",
@@ -11129,9 +11141,9 @@
     "partial_flashes": 0,
     "first_local": null,
     "last_local": null,
-    "files_found": 3098,
+    "files_found": 3243,
     "files_expected": 4320,
-    "missing_seconds": 24440,
+    "missing_seconds": 21540,
     "source": "NOAA GOES-19 Geostationary Lightning Mapper (GLM L2)",
     "label": "Satellite-detected lightning flashes within Vineland (total lightning; no ground-strike split)"
    },
@@ -11145,7 +11157,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-06T22:13:49+00:00"
+   "retrieved_at": "2026-12-06T23:02:45+00:00"
   }
  ]
 }
