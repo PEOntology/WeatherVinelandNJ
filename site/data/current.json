@@ -1,15 +1,15 @@
 {
- "retrieved_at": "2026-12-06T18:30:38+00:00",
+ "retrieved_at": "2026-12-06T18:37:46+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
   "station_name": "Millville Municipal Airport",
-  "observed_at": "2026-12-06T18:00:00+00:00",
+  "observed_at": "2026-12-06T18:20:00+00:00",
   "description": "Cloudy",
-  "temp_f": 55.4,
+  "temp_f": 53.6,
   "dewpoint_f": 48.2,
-  "humidity_pct": 76.7,
-  "wind_mph": 11.5,
+  "humidity_pct": 81.9,
+  "wind_mph": 10.4,
   "wind_gust_mph": null,
   "wind_dir_deg": 100
  },
@@ -44,5 +44,12 @@
   }
  ],
  "forecast_updated": "2026-12-06T09:07:29+00:00",
- "alerts": []
+ "alerts": [
+  {
+   "event": "Wind Advisory",
+   "headline": "Wind Advisory issued December 6 at 1:32PM EST until December 7 at 5:00PM EST by NWS Mount Holly NJ",
+   "severity": "Moderate",
+   "ends": "2026-12-07T17:00:00-05:00"
+  }
+ ]
 }
