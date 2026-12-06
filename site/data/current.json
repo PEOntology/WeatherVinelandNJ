@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-06T23:30:44+00:00",
+ "retrieved_at": "2026-12-06T23:37:51+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -47,7 +47,7 @@
  "alerts": [
   {
    "event": "Wind Advisory",
-   "headline": "Wind Advisory issued December 6 at 1:32PM EST until December 7 at 5:00PM EST by NWS Mount Holly NJ",
+   "headline": "Wind Advisory issued December 6 at 6:35PM EST until December 7 at 5:00PM EST by NWS Mount Holly NJ",
    "severity": "Moderate",
    "ends": "2026-12-07T17:00:00-05:00"
   }
