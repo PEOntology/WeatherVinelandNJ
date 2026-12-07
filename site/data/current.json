@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-07T09:44:34+00:00",
+ "retrieved_at": "2026-12-07T09:51:39+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -17,8 +17,8 @@
   {
    "name": "Overnight",
    "temp_f": 55,
-   "short": "Rain",
-   "precip_pct": 81,
+   "short": "Chance Light Rain",
+   "precip_pct": 43,
    "wind": "S 20 mph"
   },
   {
@@ -43,7 +43,7 @@
    "wind": "W 5 to 10 mph"
   }
  ],
- "forecast_updated": "2026-12-07T07:13:14+00:00",
+ "forecast_updated": "2026-12-07T09:07:33+00:00",
  "alerts": [
   {
    "event": "Wind Advisory",
