@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-07T18:19:17+00:00",
+ "retrieved_at": "2026-12-07T18:26:23+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -17,9 +17,9 @@
   {
    "name": "This Afternoon",
    "temp_f": 68,
-   "short": "Mostly Sunny",
-   "precip_pct": 6,
-   "wind": "W 20 to 25 mph"
+   "short": "Sunny",
+   "precip_pct": 3,
+   "wind": "NW 20 to 25 mph"
   },
   {
    "name": "Tonight",
@@ -47,7 +47,7 @@
  "alerts": [
   {
    "event": "Wind Advisory",
-   "headline": "Wind Advisory issued December 7 at 1:47AM EST until December 7 at 5:00PM EST by NWS Mount Holly NJ",
+   "headline": "Wind Advisory issued December 7 at 1:25PM EST until December 7 at 5:00PM EST by NWS Mount Holly NJ",
    "severity": "Moderate",
    "ends": "2026-12-07T17:00:00-05:00"
   }
