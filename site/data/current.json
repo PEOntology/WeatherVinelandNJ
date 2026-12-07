@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-07T14:16:04+00:00",
+ "retrieved_at": "2026-12-07T14:23:09+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -17,8 +17,8 @@
   {
    "name": "Today",
    "temp_f": 68,
-   "short": "Chance Rain Showers then Mostly Sunny",
-   "precip_pct": 30,
+   "short": "Mostly Sunny",
+   "precip_pct": 14,
    "wind": "W 20 to 25 mph"
   },
   {
