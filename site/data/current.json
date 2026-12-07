@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-07T15:42:12+00:00",
+ "retrieved_at": "2026-12-07T15:49:01+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -47,7 +47,7 @@
  "alerts": [
   {
    "event": "Coastal Flood Advisory",
-   "headline": "Coastal Flood Advisory issued December 7 at 6:21AM EST until December 7 at 11:00AM EST by NWS Mount Holly NJ",
+   "headline": "Coastal Flood Advisory issued December 7 at 10:43AM EST until December 7 at 11:00AM EST by NWS Mount Holly NJ",
    "severity": "Minor",
    "ends": "2026-12-07T11:00:00-05:00"
   },
