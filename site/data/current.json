@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-07T10:41:43+00:00",
+ "retrieved_at": "2026-12-07T10:42:05+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -18,7 +18,7 @@
    "name": "Overnight",
    "temp_f": 55,
    "short": "Chance Light Rain",
-   "precip_pct": 43,
+   "precip_pct": 39,
    "wind": "S 20 mph"
   },
   {
