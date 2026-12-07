@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-07T00:06:29+00:00",
+ "retrieved_at": "2026-12-07T00:13:34+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -19,21 +19,21 @@
    "temp_f": 55,
    "short": "Light Rain",
    "precip_pct": 99,
-   "wind": "SE 10 to 15 mph"
+   "wind": "SE 15 to 20 mph"
   },
   {
    "name": "Monday",
    "temp_f": 70,
    "short": "Chance Light Rain then Mostly Sunny",
    "precip_pct": 27,
-   "wind": "W 15 to 20 mph"
+   "wind": "W 15 to 30 mph"
   },
   {
    "name": "Monday Night",
    "temp_f": 30,
-   "short": "Clear",
+   "short": "Mostly Clear",
    "precip_pct": 0,
-   "wind": "NW 5 to 15 mph"
+   "wind": "W 5 to 25 mph"
   },
   {
    "name": "Tuesday",
@@ -43,7 +43,7 @@
    "wind": "W 5 mph"
   }
  ],
- "forecast_updated": "2026-12-06T21:07:47+00:00",
+ "forecast_updated": "2026-12-06T23:40:11+00:00",
  "alerts": [
   {
    "event": "Wind Advisory",
