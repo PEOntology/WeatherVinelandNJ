@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-09T06:24:31+00:00",
+ "retrieved_at": "2026-12-09T06:31:36+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -15,9 +15,9 @@
  },
  "forecast": [
   {
-   "name": "Overnight",
+   "name": "Tonight",
    "temp_f": 28,
-   "short": "Mostly Clear",
+   "short": "Partly Cloudy",
    "precip_pct": 0,
    "wind": "SW 5 mph"
   },
