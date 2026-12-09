@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-09T18:47:40+00:00",
+ "retrieved_at": "2026-12-09T18:54:45+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -15,34 +15,34 @@
  },
  "forecast": [
   {
-   "name": "Today",
-   "temp_f": 51,
-   "short": "Mostly Sunny",
+   "name": "This Afternoon",
+   "temp_f": 52,
+   "short": "Partly Sunny",
    "precip_pct": 0,
-   "wind": "W 0 to 5 mph"
+   "wind": "NW 0 to 5 mph"
   },
   {
    "name": "Tonight",
-   "temp_f": 33,
+   "temp_f": 32,
    "short": "Mostly Cloudy",
-   "precip_pct": 2,
+   "precip_pct": 1,
    "wind": "0 mph"
   },
   {
    "name": "Thursday",
    "temp_f": 55,
    "short": "Mostly Sunny",
-   "precip_pct": 4,
-   "wind": "NE 0 to 5 mph"
+   "precip_pct": 3,
+   "wind": "E 0 to 5 mph"
   },
   {
    "name": "Thursday Night",
-   "temp_f": 34,
-   "short": "Rain Showers Likely",
-   "precip_pct": 57,
-   "wind": "S 0 to 5 mph"
+   "temp_f": 35,
+   "short": "Chance Light Rain",
+   "precip_pct": 51,
+   "wind": "NW 0 to 5 mph"
   }
  ],
- "forecast_updated": "2026-12-09T09:07:25+00:00",
+ "forecast_updated": "2026-12-09T18:30:22+00:00",
  "alerts": []
 }
