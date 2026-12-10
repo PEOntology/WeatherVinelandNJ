@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-10T21:55:55+00:00",
+ "retrieved_at": "2026-12-10T22:03:01+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -43,6 +43,6 @@
    "wind": "NW 5 to 10 mph"
   }
  ],
- "forecast_updated": "2026-12-10T18:38:52+00:00",
+ "forecast_updated": "2026-12-10T21:08:01+00:00",
  "alerts": []
 }
