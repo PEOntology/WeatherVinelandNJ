@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-11T09:42:46+00:00",
+ "retrieved_at": "2026-12-11T09:43:05+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -19,7 +19,7 @@
    "temp_f": 36,
    "short": "Chance Rain Showers",
    "precip_pct": 42,
-   "wind": "NE 0 to 5 mph"
+   "wind": "N 0 to 5 mph"
   },
   {
    "name": "Friday",
