@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-15T18:29:10+00:00",
+ "retrieved_at": "2026-12-15T18:36:15+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -44,12 +44,5 @@
   }
  ],
  "forecast_updated": "2026-12-15T11:05:03+00:00",
- "alerts": [
-  {
-   "event": "Tsunami Warning",
-   "headline": "TEST Tsunami Warning issued December 15 at 12:30PM EST until December 15 at 1:30PM EST by NWS National Tsunami Warning Center",
-   "severity": "Extreme",
-   "ends": "2026-12-15T13:30:00-05:00"
-  }
- ]
+ "alerts": []
 }
