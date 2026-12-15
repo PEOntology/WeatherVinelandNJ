@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-15T00:59:18+00:00",
+ "retrieved_at": "2026-12-15T01:06:23+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -18,7 +18,7 @@
    "name": "Tonight",
    "temp_f": 59,
    "short": "Heavy Rain",
-   "precip_pct": 90,
+   "precip_pct": 93,
    "wind": "S 10 to 25 mph"
   },
   {
@@ -47,7 +47,7 @@
  "alerts": [
   {
    "event": "Wind Advisory",
-   "headline": "Wind Advisory issued December 14 at 1:59PM EST until December 14 at 9:00PM EST by NWS Mount Holly NJ",
+   "headline": "Wind Advisory issued December 14 at 8:02PM EST until December 14 at 9:00PM EST by NWS Mount Holly NJ",
    "severity": "Moderate",
    "ends": "2026-12-14T21:00:00-05:00"
   }
