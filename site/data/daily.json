@@ -5,7 +5,7 @@
  "boundary_approximate": false,
  "timezone": "America/New_York",
  "start_date": "2026-05-01",
- "generated_at": "2026-12-15T20:24:42+00:00",
+ "generated_at": "2026-12-15T21:15:56+00:00",
  "lightning_events_published": false,
  "records": [
   {
@@ -11599,9 +11599,9 @@
    "day_ended": false,
    "rain_estimated": {
     "value_in": null,
-    "partial_in": 0.19,
+    "partial_in": 0.22,
     "hours_expected": 24,
-    "hours_found": 15,
+    "hours_found": 16,
     "status": "provisional",
     "source": "NOAA MRMS MultiSensor QPE, 1-hour (Pass 2 gauge-corrected; some hours Pass 1)",
     "label": "Estimated precipitation, Vineland area average"
@@ -11611,7 +11611,7 @@
     "name": "Millville Municipal Airport",
     "label": "Nearby station precipitation, Millville Municipal Airport",
     "source": "Iowa Environmental Mesonet ASOS daily summary",
-    "value_in": 0.05,
+    "value_in": 0.06,
     "trace": false,
     "status": "complete"
    },
@@ -11627,9 +11627,9 @@
     "partial_flashes": 0,
     "first_local": null,
     "last_local": null,
-    "files_found": 2771,
+    "files_found": 2926,
     "files_expected": 4320,
-    "missing_seconds": 30980,
+    "missing_seconds": 27880,
     "source": "NOAA GOES-19 Geostationary Lightning Mapper (GLM L2)",
     "label": "Satellite-detected lightning flashes within Vineland (total lightning; no ground-strike split)"
    },
@@ -11643,7 +11643,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-15T20:24:31+00:00"
+   "retrieved_at": "2026-12-15T21:15:49+00:00"
   }
  ]
 }
