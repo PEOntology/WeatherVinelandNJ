@@ -1,11 +1,48 @@
 {
- "retrieved_at": "2026-12-15T04:54:59+00:00",
- "errors": [
-  "observation: GET https://api.weather.gov/stations/KMIV/observations/latest -> HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;api&#46;weather&#46;gov&#47;stations&#47;KMIV&#47;observations&",
-  "forecast: GET https://api.weather.gov/points/39.4864,-75.026 -> HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;api&#46;weather&#46;gov&#47;points&#47;39&#46;4864&#44;&#45;75&",
-  "alerts: GET https://api.weather.gov/alerts/active -> HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;api&#46;weather&#46;gov&#47;alerts&#47;active&#63;\" on this ser"
+ "retrieved_at": "2026-12-15T04:56:27+00:00",
+ "errors": [],
+ "observation": {
+  "station": "KMIV",
+  "station_name": "Millville Municipal Airport",
+  "observed_at": "2026-12-15T04:10:00+00:00",
+  "description": "Cloudy",
+  "temp_f": 62.6,
+  "dewpoint_f": 60.8,
+  "humidity_pct": 93.8,
+  "wind_mph": 4.6,
+  "wind_gust_mph": null,
+  "wind_dir_deg": 200
+ },
+ "forecast": [
+  {
+   "name": "Tonight",
+   "temp_f": 59,
+   "short": "Heavy Rain",
+   "precip_pct": 93,
+   "wind": "S 10 to 25 mph"
+  },
+  {
+   "name": "Tuesday",
+   "temp_f": 66,
+   "short": "Light Rain Likely",
+   "precip_pct": 68,
+   "wind": "SW 10 mph"
+  },
+  {
+   "name": "Tuesday Night",
+   "temp_f": 40,
+   "short": "Light Rain",
+   "precip_pct": 85,
+   "wind": "W 5 to 15 mph"
+  },
+  {
+   "name": "Wednesday",
+   "temp_f": 46,
+   "short": "Chance Light Rain",
+   "precip_pct": 27,
+   "wind": "NW 10 to 20 mph"
+  }
  ],
- "observation": null,
- "forecast": null,
- "alerts": null
+ "forecast_updated": "2026-12-14T21:08:08+00:00",
+ "alerts": []
 }
