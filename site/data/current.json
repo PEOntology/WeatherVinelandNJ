@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-15T04:47:55+00:00",
+ "retrieved_at": "2026-12-15T04:54:59+00:00",
  "errors": [
   "observation: GET https://api.weather.gov/stations/KMIV/observations/latest -> HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;api&#46;weather&#46;gov&#47;stations&#47;KMIV&#47;observations&",
   "forecast: GET https://api.weather.gov/points/39.4864,-75.026 -> HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;api&#46;weather&#46;gov&#47;points&#47;39&#46;4864&#44;&#45;75&",
