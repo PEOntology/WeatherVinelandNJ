@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-15T20:23:36+00:00",
+ "retrieved_at": "2026-12-15T20:24:12+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -17,8 +17,8 @@
   {
    "name": "Today",
    "temp_f": 66,
-   "short": "Light Rain",
-   "precip_pct": 80,
+   "short": "Light Rain Likely",
+   "precip_pct": 67,
    "wind": "SW 5 to 10 mph"
   },
   {
