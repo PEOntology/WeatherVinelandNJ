@@ -5,7 +5,7 @@
  "boundary_approximate": false,
  "timezone": "America/New_York",
  "start_date": "2026-05-01",
- "generated_at": "2026-12-16T04:48:54+00:00",
+ "generated_at": "2026-12-16T05:07:23+00:00",
  "lightning_events_published": false,
  "records": [
   {
@@ -11535,7 +11535,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-15T12:53:54+00:00"
+   "retrieved_at": "2026-12-16T05:07:17+00:00"
   },
   {
    "date": "2026-12-14",
@@ -11589,21 +11589,21 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-15T12:53:54+00:00"
+   "retrieved_at": "2026-12-16T05:07:18+00:00"
   },
   {
    "date": "2026-12-15",
    "area": "Vineland, NJ",
    "coverage": "City of Vineland municipal boundary (Census place 3476070)",
    "status": "provisional",
-   "day_ended": false,
+   "day_ended": true,
    "rain_estimated": {
     "value_in": null,
-    "partial_in": 0.73,
+    "partial_in": 0.72,
     "hours_expected": 24,
     "hours_found": 23,
     "status": "provisional",
-    "source": "NOAA MRMS MultiSensor QPE, 1-hour (Pass 2 gauge-corrected; some hours Pass 1)",
+    "source": "NOAA MRMS MultiSensor QPE, 1-hour (Pass 2 gauge-corrected)",
     "label": "Estimated precipitation, Vineland area average"
    },
    "rain_station": {
@@ -11611,7 +11611,7 @@
     "name": "Millville Municipal Airport",
     "label": "Nearby station precipitation, Millville Municipal Airport",
     "source": "Iowa Environmental Mesonet ASOS daily summary",
-    "value_in": 0.6,
+    "value_in": 0.62,
     "trace": false,
     "status": "complete"
    },
@@ -11627,9 +11627,9 @@
     "partial_flashes": null,
     "first_local": "2026-12-15T22:10:00-05:00",
     "last_local": "2026-12-15T22:13:40-05:00",
-    "files_found": 4284,
+    "files_found": 4318,
     "files_expected": 4320,
-    "missing_seconds": 720,
+    "missing_seconds": 40,
     "source": "NOAA GOES-19 Geostationary Lightning Mapper (GLM L2)",
     "label": "Satellite-detected lightning flashes within Vineland (total lightning; no ground-strike split)"
    },
@@ -11643,7 +11643,7 @@
     "first_local": "2026-12-15T22:07:45-05:00",
     "last_local": "2026-12-15T22:17:17-05:00"
    },
-   "retrieved_at": "2026-12-16T04:48:48+00:00"
+   "retrieved_at": "2026-12-16T05:07:19+00:00"
   }
  ]
 }
