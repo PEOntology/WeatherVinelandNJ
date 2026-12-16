@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-16T18:27:00+00:00",
+ "retrieved_at": "2026-12-16T18:34:06+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -15,11 +15,11 @@
  },
  "forecast": [
   {
-   "name": "This Afternoon",
+   "name": "Today",
    "temp_f": 44,
-   "short": "Slight Chance Rain Showers",
-   "precip_pct": 20,
-   "wind": "W 20 mph"
+   "short": "Chance Rain Showers",
+   "precip_pct": 40,
+   "wind": "W 15 to 20 mph"
   },
   {
    "name": "Tonight",
