@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-17T06:53:44+00:00",
+ "retrieved_at": "2026-12-17T07:00:50+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -15,11 +15,11 @@
  },
  "forecast": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp_f": 26,
-   "short": "Slight Chance Rain And Snow Showers then Mostly Clear",
-   "precip_pct": 15,
-   "wind": "W 5 to 15 mph"
+   "short": "Clear",
+   "precip_pct": 0,
+   "wind": "W 5 to 10 mph"
   },
   {
    "name": "Thursday",
