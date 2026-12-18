@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-18T09:29:27+00:00",
+ "retrieved_at": "2026-12-18T09:30:01+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -19,7 +19,7 @@
    "temp_f": 27,
    "short": "Mostly Clear",
    "precip_pct": 1,
-   "wind": "SW 0 to 5 mph"
+   "wind": "0 mph"
   },
   {
    "name": "Friday",
@@ -43,6 +43,6 @@
    "wind": "NW 5 mph"
   }
  ],
- "forecast_updated": "2026-12-18T06:27:38+00:00",
+ "forecast_updated": "2026-12-18T09:07:33+00:00",
  "alerts": []
 }
