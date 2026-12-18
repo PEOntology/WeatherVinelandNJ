@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-18T03:10:37+00:00",
+ "retrieved_at": "2026-12-18T03:17:45+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -17,7 +17,7 @@
   {
    "name": "Tonight",
    "temp_f": 27,
-   "short": "Mostly Cloudy",
+   "short": "Partly Cloudy",
    "precip_pct": 4,
    "wind": "SW 5 mph"
   },
