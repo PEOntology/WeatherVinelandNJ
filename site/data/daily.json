@@ -5,7 +5,7 @@
  "boundary_approximate": false,
  "timezone": "America/New_York",
  "start_date": "2026-05-01",
- "generated_at": "2026-12-19T22:00:32+00:00",
+ "generated_at": "2026-12-19T22:15:15+00:00",
  "lightning_events_published": false,
  "records": [
   {
@@ -11843,9 +11843,9 @@
     "partial_flashes": 0,
     "first_local": null,
     "last_local": null,
-    "files_found": 3054,
+    "files_found": 3099,
     "files_expected": 4320,
-    "missing_seconds": 25320,
+    "missing_seconds": 24420,
     "source": "NOAA GOES-19 Geostationary Lightning Mapper (GLM L2)",
     "label": "Satellite-detected lightning flashes within Vineland (total lightning; no ground-strike split)"
    },
@@ -11855,11 +11855,11 @@
     "status": "provisional",
     "flashes": null,
     "partial_flashes": 0,
-    "uncovered_minutes": 19,
+    "uncovered_minutes": 17,
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-19T22:00:20+00:00"
+   "retrieved_at": "2026-12-19T22:15:11+00:00"
   }
  ]
 }
