@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-19T17:07:33+00:00",
+ "retrieved_at": "2026-12-19T17:14:38+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -15,9 +15,9 @@
  },
  "forecast": [
   {
-   "name": "This Afternoon",
+   "name": "Today",
    "temp_f": 42,
-   "short": "Partly Sunny",
+   "short": "Mostly Cloudy",
    "precip_pct": 0,
    "wind": "NW 5 to 10 mph"
   },
