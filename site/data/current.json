@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-19T04:42:01+00:00",
+ "retrieved_at": "2026-12-19T04:42:31+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -17,9 +17,9 @@
   {
    "name": "Tonight",
    "temp_f": 26,
-   "short": "Mostly Cloudy",
-   "precip_pct": 0,
-   "wind": "W 5 mph"
+   "short": "Scattered Rain Showers then Mostly Cloudy",
+   "precip_pct": 5,
+   "wind": "W 5 to 10 mph"
   },
   {
    "name": "Saturday",
