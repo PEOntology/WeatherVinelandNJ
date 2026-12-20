@@ -1,25 +1,25 @@
 {
- "retrieved_at": "2026-12-20T17:25:42+00:00",
+ "retrieved_at": "2026-12-20T17:32:33+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
   "station_name": "Millville Municipal Airport",
-  "observed_at": "2026-12-20T17:05:00+00:00",
+  "observed_at": "2026-12-20T17:15:00+00:00",
   "description": "Clear",
   "temp_f": 42.8,
   "dewpoint_f": 24.8,
   "humidity_pct": 48.7,
-  "wind_mph": 10.4,
-  "wind_gust_mph": 16.1,
-  "wind_dir_deg": 260
+  "wind_mph": 12.7,
+  "wind_gust_mph": 19.6,
+  "wind_dir_deg": 270
  },
  "forecast": [
   {
    "name": "This Afternoon",
    "temp_f": 45,
-   "short": "Mostly Sunny",
+   "short": "Sunny",
    "precip_pct": 1,
-   "wind": "W 5 to 10 mph"
+   "wind": "W 0 to 10 mph"
   },
   {
    "name": "Tonight",
