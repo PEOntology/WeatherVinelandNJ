@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-20T17:32:33+00:00",
+ "retrieved_at": "2026-12-20T17:39:38+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -15,7 +15,7 @@
  },
  "forecast": [
   {
-   "name": "This Afternoon",
+   "name": "Today",
    "temp_f": 45,
    "short": "Sunny",
    "precip_pct": 1,
