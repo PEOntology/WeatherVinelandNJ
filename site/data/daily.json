@@ -5,7 +5,7 @@
  "boundary_approximate": false,
  "timezone": "America/New_York",
  "start_date": "2026-05-01",
- "generated_at": "2026-12-21T15:09:22+00:00",
+ "generated_at": "2026-12-21T16:03:07+00:00",
  "lightning_events_published": false,
  "records": [
   {
@@ -11925,19 +11925,16 @@
     "value_in": null,
     "partial_in": 0.0,
     "hours_expected": 24,
-    "hours_found": 9,
+    "hours_found": 10,
     "status": "provisional",
     "source": "NOAA MRMS MultiSensor QPE, 1-hour (Pass 2 gauge-corrected)",
     "label": "Estimated precipitation, Vineland area average"
    },
    "rain_station": {
-    "station": "KMIV",
-    "name": "Millville Municipal Airport",
-    "label": "Nearby station precipitation, Millville Municipal Airport",
-    "source": "Iowa Environmental Mesonet ASOS daily summary",
-    "value_in": 0.0,
-    "trace": false,
-    "status": "complete"
+    "value_in": null,
+    "status": "unavailable",
+    "reason": "GET https://mesonet.agron.iastate.edu/api/1/daily.json failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /api/1/daily.json?station=MIV&network=NJ_ASOS&year=2026&month=12 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.e",
+    "station": "KMIV"
    },
    "lightning": {
     "source": "Xweather detected lightning (Lightning Enterprise)",
@@ -11951,9 +11948,9 @@
     "partial_flashes": 0,
     "first_local": null,
     "last_local": null,
-    "files_found": 1819,
+    "files_found": 1968,
     "files_expected": 4320,
-    "missing_seconds": 50020,
+    "missing_seconds": 47040,
     "source": "NOAA GOES-19 Geostationary Lightning Mapper (GLM L2)",
     "label": "Satellite-detected lightning flashes within Vineland (total lightning; no ground-strike split)"
    },
@@ -11967,7 +11964,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-21T15:09:05+00:00"
+   "retrieved_at": "2026-12-21T15:58:46+00:00"
   }
  ]
 }
