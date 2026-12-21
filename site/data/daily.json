@@ -5,7 +5,7 @@
  "boundary_approximate": false,
  "timezone": "America/New_York",
  "start_date": "2026-05-01",
- "generated_at": "2026-12-21T20:13:49+00:00",
+ "generated_at": "2026-12-21T20:34:47+00:00",
  "lightning_events_published": false,
  "records": [
   {
@@ -11757,7 +11757,7 @@
    "date": "2026-12-18",
    "area": "Vineland, NJ",
    "coverage": "City of Vineland municipal boundary (Census place 3476070)",
-   "status": "complete",
+   "status": "incomplete",
    "day_ended": true,
    "rain_estimated": {
     "value_in": 0.0,
@@ -11769,13 +11769,10 @@
     "label": "Estimated precipitation, Vineland area average"
    },
    "rain_station": {
-    "station": "KMIV",
-    "name": "Millville Municipal Airport",
-    "label": "Nearby station precipitation, Millville Municipal Airport",
-    "source": "Iowa Environmental Mesonet ASOS daily summary",
-    "value_in": 0.0,
-    "trace": false,
-    "status": "complete"
+    "value_in": null,
+    "status": "unavailable",
+    "reason": "GET https://mesonet.agron.iastate.edu/api/1/daily.json failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /api/1/daily.json?station=MIV&network=NJ_ASOS&year=2026&month=12 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.e",
+    "station": "KMIV"
    },
    "lightning": {
     "source": "Xweather detected lightning (Lightning Enterprise)",
@@ -11805,13 +11802,13 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-21T12:38:26+00:00"
+   "retrieved_at": "2026-12-21T20:22:03+00:00"
   },
   {
    "date": "2026-12-19",
    "area": "Vineland, NJ",
    "coverage": "City of Vineland municipal boundary (Census place 3476070)",
-   "status": "complete",
+   "status": "incomplete",
    "day_ended": true,
    "rain_estimated": {
     "value_in": 0.0,
@@ -11823,13 +11820,10 @@
     "label": "Estimated precipitation, Vineland area average"
    },
    "rain_station": {
-    "station": "KMIV",
-    "name": "Millville Municipal Airport",
-    "label": "Nearby station precipitation, Millville Municipal Airport",
-    "source": "Iowa Environmental Mesonet ASOS daily summary",
-    "value_in": 0.0,
-    "trace": false,
-    "status": "complete"
+    "value_in": null,
+    "status": "unavailable",
+    "reason": "GET https://mesonet.agron.iastate.edu/api/1/daily.json failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /api/1/daily.json?station=MIV&network=NJ_ASOS&year=2026&month=12 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.e",
+    "station": "KMIV"
    },
    "lightning": {
     "source": "Xweather detected lightning (Lightning Enterprise)",
@@ -11859,13 +11853,13 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-21T12:38:26+00:00"
+   "retrieved_at": "2026-12-21T20:26:18+00:00"
   },
   {
    "date": "2026-12-20",
    "area": "Vineland, NJ",
    "coverage": "City of Vineland municipal boundary (Census place 3476070)",
-   "status": "complete",
+   "status": "incomplete",
    "day_ended": true,
    "rain_estimated": {
     "value_in": 0.0,
@@ -11877,13 +11871,10 @@
     "label": "Estimated precipitation, Vineland area average"
    },
    "rain_station": {
-    "station": "KMIV",
-    "name": "Millville Municipal Airport",
-    "label": "Nearby station precipitation, Millville Municipal Airport",
-    "source": "Iowa Environmental Mesonet ASOS daily summary",
-    "value_in": 0.0,
-    "trace": false,
-    "status": "complete"
+    "value_in": null,
+    "status": "unavailable",
+    "reason": "GET https://mesonet.agron.iastate.edu/api/1/daily.json failed: HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /api/1/daily.json?station=MIV&network=NJ_ASOS&year=2026&month=12 (Caused by NewConnectionError(\"HTTPSConnection(host='mesonet.agron.iastate.e",
+    "station": "KMIV"
    },
    "lightning": {
     "source": "Xweather detected lightning (Lightning Enterprise)",
@@ -11913,7 +11904,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-21T12:38:27+00:00"
+   "retrieved_at": "2026-12-21T20:30:32+00:00"
   },
   {
    "date": "2026-12-21",
