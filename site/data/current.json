@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-23T20:11:02+00:00",
+ "retrieved_at": "2026-12-23T20:11:01+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -15,11 +15,11 @@
  },
  "forecast": [
   {
-   "name": "Today",
+   "name": "This Afternoon",
    "temp_f": 66,
-   "short": "Mostly Cloudy",
+   "short": "Cloudy",
    "precip_pct": 14,
-   "wind": "SE 10 to 15 mph"
+   "wind": "SE 15 mph"
   },
   {
    "name": "Tonight",
