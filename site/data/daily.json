@@ -5,7 +5,7 @@
  "boundary_approximate": false,
  "timezone": "America/New_York",
  "start_date": "2026-05-01",
- "generated_at": "2026-12-24T12:14:19+00:00",
+ "generated_at": "2026-12-24T13:04:30+00:00",
  "lightning_events_published": false,
  "records": [
   {
@@ -11967,7 +11967,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-23T18:02:01+00:00"
+   "retrieved_at": "2026-12-24T13:04:29+00:00"
   },
   {
    "date": "2026-12-22",
@@ -12021,7 +12021,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-23T18:02:01+00:00"
+   "retrieved_at": "2026-12-24T13:04:29+00:00"
   },
   {
    "date": "2026-12-23",
@@ -12075,7 +12075,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-24T11:21:25+00:00"
+   "retrieved_at": "2026-12-24T13:04:30+00:00"
   },
   {
    "date": "2026-12-24",
@@ -12085,9 +12085,9 @@
    "day_ended": false,
    "rain_estimated": {
     "value_in": null,
-    "partial_in": 1.37,
+    "partial_in": 1.92,
     "hours_expected": 24,
-    "hours_found": 6,
+    "hours_found": 7,
     "status": "provisional",
     "source": "NOAA MRMS MultiSensor QPE, 1-hour (Pass 2 gauge-corrected)",
     "label": "Estimated precipitation, Vineland area average"
@@ -12097,7 +12097,7 @@
     "name": "Millville Municipal Airport",
     "label": "Nearby station precipitation, Millville Municipal Airport",
     "source": "Iowa Environmental Mesonet ASOS daily summary",
-    "value_in": 2.52,
+    "value_in": 2.73,
     "trace": false,
     "status": "complete"
    },
@@ -12113,9 +12113,9 @@
     "partial_flashes": 0,
     "first_local": null,
     "last_local": null,
-    "files_found": 1299,
+    "files_found": 1448,
     "files_expected": 4320,
-    "missing_seconds": 60420,
+    "missing_seconds": 57440,
     "source": "NOAA GOES-19 Geostationary Lightning Mapper (GLM L2)",
     "label": "Satellite-detected lightning flashes within Vineland (total lightning; no ground-strike split)"
    },
@@ -12129,7 +12129,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-24T12:14:03+00:00"
+   "retrieved_at": "2026-12-24T13:03:43+00:00"
   }
  ]
 }
