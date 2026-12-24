@@ -1,17 +1,17 @@
 {
- "retrieved_at": "2026-12-24T17:55:39+00:00",
+ "retrieved_at": "2026-12-24T18:02:43+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
   "station_name": "Millville Municipal Airport",
-  "observed_at": "2026-12-24T17:05:00+00:00",
-  "description": "Light Rain",
+  "observed_at": "2026-12-24T17:40:00+00:00",
+  "description": "Light Rain and Fog/Mist",
   "temp_f": 64.4,
   "dewpoint_f": 62.6,
   "humidity_pct": 93.9,
-  "wind_mph": 10.4,
+  "wind_mph": 6.9,
   "wind_gust_mph": null,
-  "wind_dir_deg": 180
+  "wind_dir_deg": 160
  },
  "forecast": [
   {
@@ -45,12 +45,6 @@
  ],
  "forecast_updated": "2026-12-24T14:07:25+00:00",
  "alerts": [
-  {
-   "event": "Coastal Flood Warning",
-   "headline": "Coastal Flood Warning issued December 24 at 12:05PM EST until December 24 at 1:00PM EST by NWS Mount Holly NJ",
-   "severity": "Severe",
-   "ends": "2026-12-24T13:00:00-05:00"
-  },
   {
    "event": "Flood Watch",
    "headline": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
