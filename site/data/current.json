@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-24T09:51:04+00:00",
+ "retrieved_at": "2026-12-24T09:58:08+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -46,16 +46,16 @@
  "forecast_updated": "2026-12-24T09:08:09+00:00",
  "alerts": [
   {
+   "event": "Flood Watch",
+   "headline": "Flood Watch issued December 24 at 4:55AM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
+   "severity": "Severe",
+   "ends": "2026-12-25T07:00:00-05:00"
+  },
+  {
    "event": "Wind Advisory",
    "headline": "Wind Advisory issued December 24 at 12:00AM EST until December 24 at 12:00PM EST by NWS Mount Holly NJ",
    "severity": "Moderate",
    "ends": "2026-12-24T12:00:00-05:00"
-  },
-  {
-   "event": "Flood Watch",
-   "headline": "Flood Watch issued December 23 at 10:35PM EST until December 25 at 7:00AM EST by NWS Mount Holly NJ",
-   "severity": "Severe",
-   "ends": "2026-12-25T07:00:00-05:00"
   },
   {
    "event": "Coastal Flood Warning",
