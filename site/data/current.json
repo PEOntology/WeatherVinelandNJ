@@ -1,28 +1,35 @@
 {
- "retrieved_at": "2026-12-24T11:16:16+00:00",
+ "retrieved_at": "2026-12-24T11:21:24+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
   "station_name": "Millville Municipal Airport",
-  "observed_at": "2026-12-24T10:43:00+00:00",
+  "observed_at": "2026-12-24T10:52:00+00:00",
   "description": "Rain and Fog/Mist",
-  "temp_f": 62.1,
-  "dewpoint_f": 60.1,
+  "temp_f": 61.0,
+  "dewpoint_f": 59.0,
   "humidity_pct": 93.2,
-  "wind_mph": 8.1,
-  "wind_gust_mph": 28.9,
-  "wind_dir_deg": 200
+  "wind_mph": null,
+  "wind_gust_mph": null,
+  "wind_dir_deg": null
  },
  "forecast": [
   {
-   "name": "Today",
+   "name": "Overnight",
+   "temp_f": 59,
+   "short": "Rain",
+   "precip_pct": 100,
+   "wind": "S 20 mph"
+  },
+  {
+   "name": "Thursday",
    "temp_f": 66,
    "short": "Rain",
    "precip_pct": 100,
    "wind": "S 5 to 20 mph"
   },
   {
-   "name": "Tonight",
+   "name": "Thursday Night",
    "temp_f": 35,
    "short": "Rain then Rain And Snow Likely",
    "precip_pct": 100,
@@ -34,13 +41,6 @@
    "short": "Chance Rain And Snow then Mostly Sunny",
    "precip_pct": 35,
    "wind": "W 15 to 20 mph"
-  },
-  {
-   "name": "Friday Night",
-   "temp_f": 27,
-   "short": "Clear",
-   "precip_pct": 0,
-   "wind": "W 5 to 15 mph"
   }
  ],
  "forecast_updated": "2026-12-24T09:08:09+00:00",
