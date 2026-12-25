@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-25T09:42:49+00:00",
+ "retrieved_at": "2026-12-25T09:49:53+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -15,35 +15,35 @@
  },
  "forecast": [
   {
-   "name": "Overnight",
+   "name": "Tonight",
    "temp_f": 33,
-   "short": "Rain And Snow",
-   "precip_pct": 91,
-   "wind": "NW 15 mph"
-  },
-  {
-   "name": "Christmas Day",
-   "temp_f": 39,
-   "short": "Rain And Snow Likely then Partly Sunny",
-   "precip_pct": 74,
+   "short": "Rain",
+   "precip_pct": 100,
    "wind": "W 10 to 15 mph"
   },
   {
+   "name": "Christmas Day",
+   "temp_f": 40,
+   "short": "Rain And Snow Likely then Partly Sunny",
+   "precip_pct": 70,
+   "wind": "W 15 to 20 mph"
+  },
+  {
    "name": "Friday Night",
-   "temp_f": 26,
+   "temp_f": 27,
    "short": "Mostly Clear",
    "precip_pct": 0,
-   "wind": "SW 5 to 10 mph"
+   "wind": "W 10 to 15 mph"
   },
   {
    "name": "Saturday",
    "temp_f": 48,
    "short": "Mostly Sunny",
    "precip_pct": 0,
-   "wind": "SW 5 mph"
+   "wind": "SW 0 to 5 mph"
   }
  ],
- "forecast_updated": "2026-12-25T09:07:58+00:00",
+ "forecast_updated": "2026-12-24T22:56:46+00:00",
  "alerts": [
   {
    "event": "Flood Watch",
