@@ -5,7 +5,7 @@
  "boundary_approximate": false,
  "timezone": "America/New_York",
  "start_date": "2026-05-01",
- "generated_at": "2026-12-25T05:45:13+00:00",
+ "generated_at": "2026-12-25T06:32:04+00:00",
  "lightning_events_published": false,
  "records": [
   {
@@ -12084,12 +12084,12 @@
    "status": "provisional",
    "day_ended": true,
    "rain_estimated": {
-    "value_in": 3.19,
+    "value_in": 3.2,
     "partial_in": null,
     "hours_expected": 24,
     "hours_found": 24,
     "status": "provisional",
-    "source": "NOAA MRMS MultiSensor QPE, 1-hour (Pass 2 gauge-corrected; some hours Pass 1)",
+    "source": "NOAA MRMS MultiSensor QPE, 1-hour (Pass 2 gauge-corrected)",
     "label": "Estimated precipitation, Vineland area average"
    },
    "rain_station": {
@@ -12129,7 +12129,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-25T05:45:05+00:00"
+   "retrieved_at": "2026-12-25T06:31:31+00:00"
   },
   {
    "date": "2026-12-25",
@@ -12139,11 +12139,11 @@
    "day_ended": false,
    "rain_estimated": {
     "value_in": null,
-    "partial_in": null,
+    "partial_in": 0.0,
     "hours_expected": 24,
-    "hours_found": 0,
-    "status": "unavailable",
-    "source": "NOAA MRMS MultiSensor QPE, 1-hour (Pass 2 gauge-corrected)",
+    "hours_found": 1,
+    "status": "provisional",
+    "source": "NOAA MRMS MultiSensor QPE, 1-hour (Pass 2 gauge-corrected; some hours Pass 1)",
     "label": "Estimated precipitation, Vineland area average"
    },
    "rain_station": {
@@ -12151,9 +12151,9 @@
     "name": "Millville Municipal Airport",
     "label": "Nearby station precipitation, Millville Municipal Airport",
     "source": "Iowa Environmental Mesonet ASOS daily summary",
-    "value_in": null,
+    "value_in": 0.06,
     "trace": false,
-    "status": "unavailable"
+    "status": "complete"
    },
    "lightning": {
     "source": "Xweather detected lightning (Lightning Enterprise)",
@@ -12167,9 +12167,9 @@
     "partial_flashes": 0,
     "first_local": null,
     "last_local": null,
-    "files_found": 134,
+    "files_found": 275,
     "files_expected": 4320,
-    "missing_seconds": 83720,
+    "missing_seconds": 80900,
     "source": "NOAA GOES-19 Geostationary Lightning Mapper (GLM L2)",
     "label": "Satellite-detected lightning flashes within Vineland (total lightning; no ground-strike split)"
    },
@@ -12183,7 +12183,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-25T05:45:09+00:00"
+   "retrieved_at": "2026-12-25T06:31:55+00:00"
   }
  ]
 }
