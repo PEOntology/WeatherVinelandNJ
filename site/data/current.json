@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-25T18:08:23+00:00",
+ "retrieved_at": "2026-12-25T18:08:52+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -23,26 +23,26 @@
   },
   {
    "name": "Tonight",
-   "temp_f": 27,
+   "temp_f": 28,
    "short": "Mostly Clear",
    "precip_pct": 0,
-   "wind": "SW 5 to 15 mph"
+   "wind": "W 5 to 15 mph"
   },
   {
    "name": "Saturday",
    "temp_f": 48,
    "short": "Mostly Sunny",
-   "precip_pct": 0,
-   "wind": "SW 5 mph"
+   "precip_pct": 1,
+   "wind": "SW 0 to 10 mph"
   },
   {
    "name": "Saturday Night",
-   "temp_f": 31,
+   "temp_f": 30,
    "short": "Mostly Cloudy",
    "precip_pct": 0,
    "wind": "0 mph"
   }
  ],
- "forecast_updated": "2026-12-25T16:15:24+00:00",
+ "forecast_updated": "2026-12-25T17:51:01+00:00",
  "alerts": []
 }
