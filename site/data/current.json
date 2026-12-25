@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-25T13:09:20+00:00",
+ "retrieved_at": "2026-12-25T13:09:48+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -17,8 +17,8 @@
   {
    "name": "Christmas Day",
    "temp_f": 39,
-   "short": "Rain And Snow Likely then Partly Sunny",
-   "precip_pct": 74,
+   "short": "Partly Sunny",
+   "precip_pct": 3,
    "wind": "W 10 to 15 mph"
   },
   {
@@ -43,6 +43,6 @@
    "wind": "0 mph"
   }
  ],
- "forecast_updated": "2026-12-25T09:07:58+00:00",
+ "forecast_updated": "2026-12-25T12:47:51+00:00",
  "alerts": []
 }
