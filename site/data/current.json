@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-25T17:04:21+00:00",
+ "retrieved_at": "2026-12-25T17:11:25+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -17,13 +17,13 @@
   {
    "name": "Christmas Day",
    "temp_f": 39,
-   "short": "Partly Sunny",
-   "precip_pct": 0,
+   "short": "Mostly Sunny",
+   "precip_pct": 1,
    "wind": "W 15 to 20 mph"
   },
   {
    "name": "Tonight",
-   "temp_f": 27,
+   "temp_f": 26,
    "short": "Mostly Clear",
    "precip_pct": 0,
    "wind": "SW 5 to 15 mph"
@@ -43,6 +43,6 @@
    "wind": "0 mph"
   }
  ],
- "forecast_updated": "2026-12-25T16:15:24+00:00",
+ "forecast_updated": "2026-12-25T14:36:09+00:00",
  "alerts": []
 }
