@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-26T12:24:18+00:00",
+ "retrieved_at": "2026-12-26T12:24:47+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -43,7 +43,7 @@
    "wind": "NE 0 to 20 mph"
   }
  ],
- "forecast_updated": "2026-12-26T09:07:52+00:00",
+ "forecast_updated": "2026-12-26T11:56:23+00:00",
  "alerts": [
   {
    "event": "Flood Watch",
