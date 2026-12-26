@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-26T21:18:30+00:00",
+ "retrieved_at": "2026-12-26T21:25:34+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -16,14 +16,14 @@
  "forecast": [
   {
    "name": "This Afternoon",
-   "temp_f": 49,
-   "short": "Partly Sunny",
+   "temp_f": 48,
+   "short": "Mostly Sunny",
    "precip_pct": 0,
-   "wind": "SW 5 mph"
+   "wind": "SW 5 to 10 mph"
   },
   {
    "name": "Tonight",
-   "temp_f": 29,
+   "temp_f": 28,
    "short": "Mostly Cloudy",
    "precip_pct": 0,
    "wind": "0 mph"
@@ -32,18 +32,18 @@
    "name": "Sunday",
    "temp_f": 50,
    "short": "Mostly Cloudy",
-   "precip_pct": 2,
-   "wind": "0 mph"
+   "precip_pct": 0,
+   "wind": "SE 0 to 5 mph"
   },
   {
    "name": "Sunday Night",
-   "temp_f": 39,
-   "short": "Rain",
-   "precip_pct": 85,
-   "wind": "NE 0 to 25 mph"
+   "temp_f": 37,
+   "short": "Heavy Rain",
+   "precip_pct": 100,
+   "wind": "NE 0 to 20 mph"
   }
  ],
- "forecast_updated": "2026-12-26T21:08:09+00:00",
+ "forecast_updated": "2026-12-26T11:56:23+00:00",
  "alerts": [
   {
    "event": "Flood Watch",
