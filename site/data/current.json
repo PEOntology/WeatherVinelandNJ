@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-27T08:20:42+00:00",
+ "retrieved_at": "2026-12-27T08:27:53+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -16,7 +16,7 @@
  "forecast": [
   {
    "name": "Overnight",
-   "temp_f": 29,
+   "temp_f": 28,
    "short": "Mostly Cloudy",
    "precip_pct": 0,
    "wind": "0 mph"
@@ -43,7 +43,7 @@
    "wind": "N 20 to 25 mph"
   }
  ],
- "forecast_updated": "2026-12-27T07:09:26+00:00",
+ "forecast_updated": "2026-12-27T07:33:55+00:00",
  "alerts": [
   {
    "event": "High Wind Watch",
