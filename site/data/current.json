@@ -1,18 +1,10 @@
 {
- "retrieved_at": "2026-12-28T16:23:31+00:00",
- "errors": [],
- "observation": {
-  "station": "KMIV",
-  "station_name": "Millville Municipal Airport",
-  "observed_at": "2026-12-28T16:00:00+00:00",
-  "description": "Rain and Fog/Mist",
-  "temp_f": 46.4,
-  "dewpoint_f": 44.6,
-  "humidity_pct": 93.4,
-  "wind_mph": 17.3,
-  "wind_gust_mph": 25.3,
-  "wind_dir_deg": 20
- },
+ "retrieved_at": "2026-12-28T16:30:36+00:00",
+ "errors": [
+  "observation: GET https://api.weather.gov/stations/KMIV/observations/latest -> HTTP 502: {\"type\":\"https://api.weather.gov/problems/ApplicationUnavailable\",\n            \"title\":\"Application Unavailable\",\n            \"status\":502,\n            \"detail\":\"The application is temporarily unavail",
+  "alerts: GET https://api.weather.gov/alerts/active -> HTTP 502: {\"type\":\"https://api.weather.gov/problems/ApplicationUnavailable\",\n            \"title\":\"Application Unavailable\",\n            \"status\":502,\n            \"detail\":\"The application is temporarily unavail"
+ ],
+ "observation": null,
  "forecast": [
   {
    "name": "Today",
@@ -44,24 +36,5 @@
   }
  ],
  "forecast_updated": "2026-12-28T09:08:26+00:00",
- "alerts": [
-  {
-   "event": "Wind Advisory",
-   "headline": "Wind Advisory issued December 28 at 6:03AM EST until December 28 at 7:00PM EST by NWS Mount Holly NJ",
-   "severity": "Moderate",
-   "ends": "2026-12-28T19:00:00-05:00"
-  },
-  {
-   "event": "Coastal Flood Advisory",
-   "headline": "Coastal Flood Advisory issued December 28 at 4:10AM EST until December 28 at 4:00PM EST by NWS Mount Holly NJ",
-   "severity": "Minor",
-   "ends": "2026-12-28T16:00:00-05:00"
-  },
-  {
-   "event": "Flood Watch",
-   "headline": "Flood Watch issued December 28 at 1:23AM EST until December 29 at 6:00AM EST by NWS Mount Holly NJ",
-   "severity": "Severe",
-   "ends": "2026-12-29T06:00:00-05:00"
-  }
- ]
+ "alerts": null
 }
