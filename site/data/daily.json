@@ -5,7 +5,7 @@
  "boundary_approximate": false,
  "timezone": "America/New_York",
  "start_date": "2026-05-01",
- "generated_at": "2026-12-28T05:07:21+00:00",
+ "generated_at": "2026-12-28T05:57:12+00:00",
  "lightning_events_published": false,
  "records": [
   {
@@ -12246,10 +12246,10 @@
    "status": "provisional",
    "day_ended": true,
    "rain_estimated": {
-    "value_in": null,
-    "partial_in": 0.0,
+    "value_in": 0.02,
+    "partial_in": null,
     "hours_expected": 24,
-    "hours_found": 23,
+    "hours_found": 24,
     "status": "provisional",
     "source": "NOAA MRMS MultiSensor QPE, 1-hour (Pass 2 gauge-corrected)",
     "label": "Estimated precipitation, Vineland area average"
@@ -12291,7 +12291,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-28T05:07:08+00:00"
+   "retrieved_at": "2026-12-28T05:56:53+00:00"
   },
   {
    "date": "2026-12-28",
@@ -12329,9 +12329,9 @@
     "partial_flashes": 0,
     "first_local": null,
     "last_local": null,
-    "files_found": 21,
+    "files_found": 170,
     "files_expected": 4320,
-    "missing_seconds": 85980,
+    "missing_seconds": 83000,
     "source": "NOAA GOES-19 Geostationary Lightning Mapper (GLM L2)",
     "label": "Satellite-detected lightning flashes within Vineland (total lightning; no ground-strike split)"
    },
@@ -12345,7 +12345,7 @@
     "first_local": null,
     "last_local": null
    },
-   "retrieved_at": "2026-12-28T05:07:18+00:00"
+   "retrieved_at": "2026-12-28T05:56:58+00:00"
   }
  ]
 }
