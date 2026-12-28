@@ -1,40 +1,11 @@
 {
- "retrieved_at": "2026-12-28T16:45:47+00:00",
+ "retrieved_at": "2026-12-28T16:46:41+00:00",
  "errors": [
   "observation: GET https://api.weather.gov/stations/KMIV/observations/latest -> HTTP 502: {\"type\":\"https://api.weather.gov/problems/ApplicationUnavailable\",\n            \"title\":\"Application Unavailable\",\n            \"status\":502,\n            \"detail\":\"The application is temporarily unavail",
+  "forecast: GET https://api.weather.gov/gridpoints/PHI/58,59/forecast -> HTTP 502: {\"type\":\"https://api.weather.gov/problems/ApplicationUnavailable\",\n            \"title\":\"Application Unavailable\",\n            \"status\":502,\n            \"detail\":\"The application is temporarily unavail",
   "alerts: GET https://api.weather.gov/alerts/active -> HTTP 502: {\"type\":\"https://api.weather.gov/problems/ApplicationUnavailable\",\n            \"title\":\"Application Unavailable\",\n            \"status\":502,\n            \"detail\":\"The application is temporarily unavail"
  ],
  "observation": null,
- "forecast": [
-  {
-   "name": "Today",
-   "temp_f": 50,
-   "short": "Heavy Rain",
-   "precip_pct": 100,
-   "wind": "N 20 to 25 mph"
-  },
-  {
-   "name": "Tonight",
-   "temp_f": 38,
-   "short": "Light Rain",
-   "precip_pct": 75,
-   "wind": "NW 15 to 20 mph"
-  },
-  {
-   "name": "Tuesday",
-   "temp_f": 50,
-   "short": "Mostly Sunny",
-   "precip_pct": 1,
-   "wind": "W 5 to 10 mph"
-  },
-  {
-   "name": "Tuesday Night",
-   "temp_f": 34,
-   "short": "Chance Light Rain then Chance Rain And Snow",
-   "precip_pct": 48,
-   "wind": "W 0 to 5 mph"
-  }
- ],
- "forecast_updated": "2026-12-28T09:08:26+00:00",
+ "forecast": null,
  "alerts": null
 }

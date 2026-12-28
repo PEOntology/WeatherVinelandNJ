@@ -1,8 +1,8 @@
 {
  "current": {
-  "last_run": "2026-12-28T16:46:16+00:00",
+  "last_run": "2026-12-28T16:47:24+00:00",
   "last_result": "error",
-  "detail": "observation: GET https://api.weather.gov/stations/KMIV/observations/latest -> HTTP 502: {\"type\":\"https://api.weather.gov/problems/ApplicationUnavailable\",\n            \"title\":\"Application Unavailable\",\n            \"status\":502,\n            \"detail\":\"The application is temporarily unavail; alerts: GE",
+  "detail": "observation: GET https://api.weather.gov/stations/KMIV/observations/latest -> HTTP 502: {\"type\":\"https://api.weather.gov/problems/ApplicationUnavailable\",\n            \"title\":\"Application Unavailable\",\n            \"status\":502,\n            \"detail\":\"The application is temporarily unavail; forecast: ",
   "last_success": "2026-12-28T16:23:32+00:00"
  },
  "backfill": {
@@ -58,7 +58,7 @@
    "last_synced": null
   },
   "email": {
-   "configured": false
+   "configured": true
   },
   "xano": {
    "configured": true
@@ -69,10 +69,10 @@
   }
  },
  "update": {
-  "last_run": "2026-12-28T15:55:23+00:00",
+  "last_run": "2026-12-28T16:47:39+00:00",
   "last_result": "ok",
   "detail": "built 1 days",
-  "last_success": "2026-12-28T15:55:23+00:00"
+  "last_success": "2026-12-28T16:47:39+00:00"
  },
  "xano_sync": {
   "last_run": "2026-09-22T20:55:29+00:00",
