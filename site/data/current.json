@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-28T01:47:13+00:00",
+ "retrieved_at": "2026-12-28T01:47:38+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -16,7 +16,7 @@
  "forecast": [
   {
    "name": "Tonight",
-   "temp_f": 41,
+   "temp_f": 40,
    "short": "Rain",
    "precip_pct": 100,
    "wind": "NE 5 to 20 mph"
@@ -31,7 +31,7 @@
   {
    "name": "Monday Night",
    "temp_f": 35,
-   "short": "Light Rain",
+   "short": "Rain",
    "precip_pct": 81,
    "wind": "NW 15 to 20 mph"
   },
@@ -43,7 +43,7 @@
    "wind": "W 5 to 15 mph"
   }
  ],
- "forecast_updated": "2026-12-27T21:09:21+00:00",
+ "forecast_updated": "2026-12-28T01:29:26+00:00",
  "alerts": [
   {
    "event": "Flood Watch",
