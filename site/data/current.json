@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-28T18:48:12+00:00",
+ "retrieved_at": "2026-12-28T18:53:38+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -18,7 +18,7 @@
    "name": "Today",
    "temp_f": 50,
    "short": "Heavy Rain",
-   "precip_pct": 100,
+   "precip_pct": 97,
    "wind": "N 20 to 25 mph"
   },
   {
