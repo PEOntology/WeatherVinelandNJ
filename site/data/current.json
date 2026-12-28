@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-28T07:57:28+00:00",
+ "retrieved_at": "2026-12-28T07:57:44+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -15,11 +15,11 @@
  },
  "forecast": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp_f": 40,
    "short": "Rain",
    "precip_pct": 100,
-   "wind": "NE 5 to 20 mph"
+   "wind": "NE 15 to 20 mph"
   },
   {
    "name": "Monday",
