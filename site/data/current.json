@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-29T06:13:38+00:00",
+ "retrieved_at": "2026-12-29T06:20:35+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -17,9 +17,9 @@
   {
    "name": "Tonight",
    "temp_f": 38,
-   "short": "Chance Light Rain",
-   "precip_pct": 51,
-   "wind": "NW 15 mph"
+   "short": "Light Rain",
+   "precip_pct": 75,
+   "wind": "NW 15 to 20 mph"
   },
   {
    "name": "Tuesday",
@@ -44,12 +44,5 @@
   }
  ],
  "forecast_updated": "2026-12-28T21:09:06+00:00",
- "alerts": [
-  {
-   "event": "Flood Watch",
-   "headline": "Flood Watch issued December 28 at 7:31PM EST until December 29 at 6:00AM EST by NWS Mount Holly NJ",
-   "severity": "Severe",
-   "ends": "2026-12-29T06:00:00-05:00"
-  }
- ]
+ "alerts": []
 }
