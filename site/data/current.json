@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-30T08:00:19+00:00",
+ "retrieved_at": "2026-12-30T08:07:16+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -15,11 +15,11 @@
  },
  "forecast": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp_f": 32,
-   "short": "Light Rain Likely then Rain And Snow Likely",
+   "short": "Rain And Snow Likely",
    "precip_pct": 74,
-   "wind": "NW 0 to 5 mph"
+   "wind": "NW 5 mph"
   },
   {
    "name": "Wednesday",
