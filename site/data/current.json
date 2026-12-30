@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-30T10:22:19+00:00",
+ "retrieved_at": "2026-12-30T10:23:26+00:00",
  "errors": [],
  "observation": {
   "station": "KMIV",
@@ -18,7 +18,7 @@
    "name": "Overnight",
    "temp_f": 32,
    "short": "Chance Rain And Snow",
-   "precip_pct": 57,
+   "precip_pct": 28,
    "wind": "NW 10 mph"
   },
   {
